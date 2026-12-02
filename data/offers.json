@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T01:31:38Z",
+  "generated_at": "2026-12-02T01:45:39Z",
   "offers": [
     {
       "provider": "Hostinger",
@@ -8,8 +8,8 @@
       "currency": "USD",
       "offer_url": "https://www.hostinger.com/vps-hosting",
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "fetched_at": "2026-12-01T01:31:38Z",
-      "valid_until": "2027-11-30"
+      "fetched_at": "2026-12-02T01:45:39Z",
+      "valid_until": "2027-12-01"
     },
     {
       "provider": "Hostinger",
@@ -18,8 +18,8 @@
       "currency": "USD",
       "offer_url": "https://www.hostinger.com/vps-hosting",
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "fetched_at": "2026-12-01T01:31:38Z",
-      "valid_until": "2027-11-30"
+      "fetched_at": "2026-12-02T01:45:39Z",
+      "valid_until": "2027-12-01"
     },
     {
       "provider": "Hostinger",
@@ -28,8 +28,8 @@
       "currency": "USD",
       "offer_url": "https://www.hostinger.com/vps-hosting",
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "fetched_at": "2026-12-01T01:31:38Z",
-      "valid_until": "2027-11-30"
+      "fetched_at": "2026-12-02T01:45:39Z",
+      "valid_until": "2027-12-01"
     },
     {
       "provider": "Hostinger",
@@ -38,30 +38,30 @@
       "currency": "USD",
       "offer_url": "https://www.hostinger.com/vps-hosting",
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "fetched_at": "2026-12-01T01:31:38Z",
-      "valid_until": "2027-11-30"
+      "fetched_at": "2026-12-02T01:45:39Z",
+      "valid_until": "2027-12-01"
     }
   ],
   "sources": [
     {
       "provider": "Hostinger",
       "status": "offers_found",
-      "fetched_at": "2026-12-01T01:31:38Z"
+      "fetched_at": "2026-12-02T01:45:39Z"
     },
     {
       "provider": "IONOS",
       "status": "no_structured_offers",
-      "fetched_at": "2026-12-01T01:31:38Z"
+      "fetched_at": "2026-12-02T01:45:39Z"
     },
     {
       "provider": "Contabo",
       "status": "no_structured_offers",
-      "fetched_at": "2026-12-01T01:31:38Z"
+      "fetched_at": "2026-12-02T01:45:39Z"
     },
     {
       "provider": "Hetzner",
       "status": "no_structured_offers",
-      "fetched_at": "2026-12-01T01:31:38Z"
+      "fetched_at": "2026-12-02T01:45:39Z"
     }
   ]
 }
