@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:38:42Z",
+  "generated_at": "2026-12-04T20:32:04Z",
   "offers": [
     {
       "provider": "Hostinger",
@@ -8,7 +8,7 @@
       "currency": "USD",
       "offer_url": "https://www.hostinger.com/vps-hosting",
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "fetched_at": "2026-12-04T07:38:42Z",
+      "fetched_at": "2026-12-04T20:32:04Z",
       "valid_until": "2027-12-04"
     },
     {
@@ -18,7 +18,7 @@
       "currency": "USD",
       "offer_url": "https://www.hostinger.com/vps-hosting",
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "fetched_at": "2026-12-04T07:38:42Z",
+      "fetched_at": "2026-12-04T20:32:04Z",
       "valid_until": "2027-12-04"
     },
     {
@@ -28,7 +28,7 @@
       "currency": "USD",
       "offer_url": "https://www.hostinger.com/vps-hosting",
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "fetched_at": "2026-12-04T07:38:42Z",
+      "fetched_at": "2026-12-04T20:32:04Z",
       "valid_until": "2027-12-04"
     },
     {
@@ -38,7 +38,7 @@
       "currency": "USD",
       "offer_url": "https://www.hostinger.com/vps-hosting",
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "fetched_at": "2026-12-04T07:38:42Z",
+      "fetched_at": "2026-12-04T20:32:04Z",
       "valid_until": "2027-12-04"
     }
   ],
@@ -46,23 +46,23 @@
     {
       "provider": "Hostinger",
       "status": "offers_found",
-      "fetched_at": "2026-12-04T07:38:42Z"
+      "fetched_at": "2026-12-04T20:32:04Z"
     },
     {
       "provider": "IONOS",
       "status": "no_structured_offers",
-      "fetched_at": "2026-12-04T07:38:42Z"
+      "fetched_at": "2026-12-04T20:32:04Z"
     },
     {
       "provider": "Contabo",
       "status": "skipped",
       "detail": "HTTP Error 403: Forbidden",
-      "fetched_at": "2026-12-04T07:38:42Z"
+      "fetched_at": "2026-12-04T20:32:04Z"
     },
     {
       "provider": "Hetzner",
       "status": "no_structured_offers",
-      "fetched_at": "2026-12-04T07:38:42Z"
+      "fetched_at": "2026-12-04T20:32:04Z"
     }
   ]
 }
