@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:37:43Z",
+  "generated_at": "2026-12-08T17:55:33Z",
   "offers": [
     {
       "provider": "Hostinger",
@@ -8,8 +8,8 @@
       "currency": "USD",
       "offer_url": "https://www.hostinger.com/vps-hosting",
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "fetched_at": "2026-12-08T01:37:43Z",
-      "valid_until": "2027-12-07"
+      "fetched_at": "2026-12-08T17:55:33Z",
+      "valid_until": "2027-12-08"
     },
     {
       "provider": "Hostinger",
@@ -18,8 +18,8 @@
       "currency": "USD",
       "offer_url": "https://www.hostinger.com/vps-hosting",
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "fetched_at": "2026-12-08T01:37:43Z",
-      "valid_until": "2027-12-07"
+      "fetched_at": "2026-12-08T17:55:33Z",
+      "valid_until": "2027-12-08"
     },
     {
       "provider": "Hostinger",
@@ -28,8 +28,8 @@
       "currency": "USD",
       "offer_url": "https://www.hostinger.com/vps-hosting",
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "fetched_at": "2026-12-08T01:37:43Z",
-      "valid_until": "2027-12-07"
+      "fetched_at": "2026-12-08T17:55:33Z",
+      "valid_until": "2027-12-08"
     },
     {
       "provider": "Hostinger",
@@ -38,31 +38,31 @@
       "currency": "USD",
       "offer_url": "https://www.hostinger.com/vps-hosting",
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "fetched_at": "2026-12-08T01:37:43Z",
-      "valid_until": "2027-12-07"
+      "fetched_at": "2026-12-08T17:55:33Z",
+      "valid_until": "2027-12-08"
     }
   ],
   "sources": [
     {
       "provider": "Hostinger",
       "status": "offers_found",
-      "fetched_at": "2026-12-08T01:37:43Z"
+      "fetched_at": "2026-12-08T17:55:33Z"
     },
     {
       "provider": "IONOS",
       "status": "no_structured_offers",
-      "fetched_at": "2026-12-08T01:37:43Z"
+      "fetched_at": "2026-12-08T17:55:33Z"
     },
     {
       "provider": "Contabo",
       "status": "skipped",
       "detail": "HTTP Error 403: Forbidden",
-      "fetched_at": "2026-12-08T01:37:43Z"
+      "fetched_at": "2026-12-08T17:55:33Z"
     },
     {
       "provider": "Hetzner",
       "status": "no_structured_offers",
-      "fetched_at": "2026-12-08T01:37:43Z"
+      "fetched_at": "2026-12-08T17:55:33Z"
     }
   ]
 }
