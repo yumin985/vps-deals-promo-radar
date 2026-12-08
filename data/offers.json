@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:14:33Z",
+  "generated_at": "2026-12-08T01:37:43Z",
   "offers": [
     {
       "provider": "Hostinger",
@@ -8,7 +8,7 @@
       "currency": "USD",
       "offer_url": "https://www.hostinger.com/vps-hosting",
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "fetched_at": "2026-12-07T07:14:33Z",
+      "fetched_at": "2026-12-08T01:37:43Z",
       "valid_until": "2027-12-07"
     },
     {
@@ -18,7 +18,7 @@
       "currency": "USD",
       "offer_url": "https://www.hostinger.com/vps-hosting",
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "fetched_at": "2026-12-07T07:14:33Z",
+      "fetched_at": "2026-12-08T01:37:43Z",
       "valid_until": "2027-12-07"
     },
     {
@@ -28,7 +28,7 @@
       "currency": "USD",
       "offer_url": "https://www.hostinger.com/vps-hosting",
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "fetched_at": "2026-12-07T07:14:33Z",
+      "fetched_at": "2026-12-08T01:37:43Z",
       "valid_until": "2027-12-07"
     },
     {
@@ -38,7 +38,7 @@
       "currency": "USD",
       "offer_url": "https://www.hostinger.com/vps-hosting",
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "fetched_at": "2026-12-07T07:14:33Z",
+      "fetched_at": "2026-12-08T01:37:43Z",
       "valid_until": "2027-12-07"
     }
   ],
@@ -46,22 +46,23 @@
     {
       "provider": "Hostinger",
       "status": "offers_found",
-      "fetched_at": "2026-12-07T07:14:33Z"
+      "fetched_at": "2026-12-08T01:37:43Z"
     },
     {
       "provider": "IONOS",
       "status": "no_structured_offers",
-      "fetched_at": "2026-12-07T07:14:33Z"
+      "fetched_at": "2026-12-08T01:37:43Z"
     },
     {
       "provider": "Contabo",
-      "status": "no_structured_offers",
-      "fetched_at": "2026-12-07T07:14:33Z"
+      "status": "skipped",
+      "detail": "HTTP Error 403: Forbidden",
+      "fetched_at": "2026-12-08T01:37:43Z"
     },
     {
       "provider": "Hetzner",
       "status": "no_structured_offers",
-      "fetched_at": "2026-12-07T07:14:33Z"
+      "fetched_at": "2026-12-08T01:37:43Z"
     }
   ]
 }
