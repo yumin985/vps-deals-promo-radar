@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:31:37Z",
+  "generated_at": "2026-12-15T09:49:39Z",
   "offers": [
     {
       "provider": "Hostinger",
@@ -8,18 +8,18 @@
       "currency": "USD",
       "offer_url": "https://www.hostinger.com/vps-hosting",
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "fetched_at": "2026-12-14T07:31:37Z",
-      "valid_until": "2027-12-14"
+      "fetched_at": "2026-12-15T09:49:39Z",
+      "valid_until": "2027-12-15"
     },
     {
       "provider": "Hostinger",
       "title": "KVM 2",
-      "price": "8.79",
+      "price": "8.99",
       "currency": "USD",
       "offer_url": "https://www.hostinger.com/vps-hosting",
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "fetched_at": "2026-12-14T07:31:37Z",
-      "valid_until": "2027-12-14"
+      "fetched_at": "2026-12-15T09:49:39Z",
+      "valid_until": "2027-12-15"
     },
     {
       "provider": "Hostinger",
@@ -28,8 +28,8 @@
       "currency": "USD",
       "offer_url": "https://www.hostinger.com/vps-hosting",
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "fetched_at": "2026-12-14T07:31:37Z",
-      "valid_until": "2027-12-14"
+      "fetched_at": "2026-12-15T09:49:39Z",
+      "valid_until": "2027-12-15"
     },
     {
       "provider": "Hostinger",
@@ -38,31 +38,31 @@
       "currency": "USD",
       "offer_url": "https://www.hostinger.com/vps-hosting",
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "fetched_at": "2026-12-14T07:31:37Z",
-      "valid_until": "2027-12-14"
+      "fetched_at": "2026-12-15T09:49:39Z",
+      "valid_until": "2027-12-15"
     }
   ],
   "sources": [
     {
       "provider": "Hostinger",
       "status": "offers_found",
-      "fetched_at": "2026-12-14T07:31:37Z"
+      "fetched_at": "2026-12-15T09:49:39Z"
     },
     {
       "provider": "IONOS",
       "status": "no_structured_offers",
-      "fetched_at": "2026-12-14T07:31:37Z"
+      "fetched_at": "2026-12-15T09:49:39Z"
     },
     {
       "provider": "Contabo",
       "status": "skipped",
       "detail": "HTTP Error 403: Forbidden",
-      "fetched_at": "2026-12-14T07:31:37Z"
+      "fetched_at": "2026-12-15T09:49:39Z"
     },
     {
       "provider": "Hetzner",
       "status": "no_structured_offers",
-      "fetched_at": "2026-12-14T07:31:37Z"
+      "fetched_at": "2026-12-15T09:49:39Z"
     }
   ]
 }
